@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "theme": "第一位射手",
+    "visual": "绿色嫩芽、种子或豆荚",
+    "behavior": "直线单发射击",
+    "rows": [
+      2
+    ],
+    "flags": 0,
+    "waves": 5,
+    "enemies": [
+      "normal"
+    ],
+    "mode": "normal",
+    "strength": 1.0,
+    "tutorial": "projectile"
+  },
+  {
+    "id": 2,
+    "theme": "阳光工坊",
+    "visual": "太阳、花朵或发光的造型",
+    "behavior": "生产阳光",
+    "rows": [
+      1,
+      2,
+      3
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag"
+    ],
+    "mode": "normal",
+    "strength": 1.0,
+    "tutorial": "sun"
+  },
+  {
+    "id": 3,
+    "theme": "爆裂果实",
+    "visual": "水果造型",
+    "behavior": "爆炸或范围爆发",
+    "rows": [
+      1,
+      2,
+      3
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone"
+    ],
+    "mode": "normal",
+    "strength": 1.3
+  },
+  {
+    "id": 4,
+    "theme": "坚固卫士",
+    "visual": "甲壳、盾牌或盔甲",
+    "behavior": "防御、保护或承受伤害",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone"
+    ],
+    "mode": "normal",
+    "strength": 1.6
+  },
+  {
+    "id": 5,
+    "theme": "滚球派对",
+    "visual": "圆形或球类造型",
+    "behavior": "滚动攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "bucket"
+    ],
+    "mode": "bowling",
+    "strength": 2.0
+  },
+  {
+    "id": 6,
+    "theme": "地下伏击",
+    "visual": "地下生物或埋伏的造型",
+    "behavior": "陷阱、地雷或伏击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole"
+    ],
+    "mode": "normal",
+    "strength": 1.8
+  },
+  {
+    "id": 7,
+    "theme": "冰雪守卫",
+    "visual": "冰雪造型",
+    "behavior": "减速或冻结",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole"
+    ],
+    "mode": "normal",
+    "strength": 2.0
+  },
+  {
+    "id": 8,
+    "theme": "大口吞吞",
+    "visual": "大嘴造型",
+    "behavior": "咬合或吞噬",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 2.5
+  },
+  {
+    "id": 9,
+    "theme": "连击小队",
+    "visual": "多头或成组造型",
+    "behavior": "连发、分裂或多段攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 2.7
+  },
+  {
+    "id": 10,
+    "theme": "花园合奏",
+    "visual": "花束或乐器造型",
+    "behavior": "协同或连锁攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "conveyor",
+    "strength": 3.0
+  }
+]

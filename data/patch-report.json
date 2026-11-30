@@ -1,0 +1,14 @@
+{
+  "baseline_sha256": "c4e456055665fa381a3ab4b371cc81bae68cb9a6896a28e1abfbb2a6c2d34dc0",
+  "levels": {
+    "changed": false,
+    "count": 31
+  },
+  "speed": {
+    "k.value=k.value===1?2:k.": "already",
+    "`当前 ${k.value} 倍速，切换到 ${": "already",
+    "`切换到 ${k.value===1?2:k.v": "already",
+    "\"aria-pressed\":k.value!=": "already"
+  },
+  "ai_boost_script": "already"
+}

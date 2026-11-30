@@ -1,0 +1,41 @@
+{
+  "enabled": true,
+  "style": "pixel",
+  "chatConstraint": "输出必须是可直接解析的 JSON，不要包含解释文字与代码块围栏。字段缺失时宁可给出保守默认值，也不要省略字段。中文名称控制在 8 个字以内。",
+  "styles": {
+    "pixel": {
+      "label": "像素风",
+      "imageSuffix": "整体保持像素画风格，边缘清晰，色块分明，单一主体居中，背景完全透明，正面朝向镜头。",
+      "negative": "多余肢体、重影、模糊、水印、文字、复杂背景、多个主体",
+      "chatSuffix": "植物风格倾向像素画。"
+    },
+    "hand": {
+      "label": "手绘风",
+      "imageSuffix": "整体保持手绘蜡笔风格，线条自然，保留笔触颗粒，单一主体居中，背景完全透明。",
+      "negative": "3D 渲染、照片质感、写实阴影、多个主体",
+      "chatSuffix": "植物风格倾向手绘。"
+    },
+    "plush": {
+      "label": "毛绒风",
+      "imageSuffix": "整体保持毛绒玩偶质感，材质柔软，边缘圆润，单一主体居中，背景完全透明。",
+      "negative": "金属反光、硬边、多数主体、复杂场景",
+      "chatSuffix": "植物风格倾向毛绒玩偶。"
+    },
+    "cyber": {
+      "label": "赛博风",
+      "imageSuffix": "整体保持赛博霓虹风格，高对比发光边缘，单一主体居中，背景完全透明。",
+      "negative": "低对比、灰暗、多余部件、文字、多个主体",
+      "chatSuffix": "植物风格倾向赛博霓虹。"
+    }
+  },
+  "retry": {
+    "attempts": 3,
+    "baseDelayMs": 800,
+    "timeoutMs": 120000
+  },
+  "cache": {
+    "enabled": true,
+    "ttlMs": 2592000000
+  },
+  "fallback": []
+}

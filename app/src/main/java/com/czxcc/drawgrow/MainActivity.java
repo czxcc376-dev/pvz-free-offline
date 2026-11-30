@@ -50,11 +50,7 @@ public class MainActivity extends Activity {
         enableImmersiveMode();
         buildUi();
         setupWebView();
-        if (savedInstanceState != null) {
-            webView.restoreState(savedInstanceState);
-        } else {
-            webView.loadUrl(ENTRY_URL);
-        }
+        webView.loadUrl(ENTRY_URL);
     }
 
     private void enableImmersiveMode() {
@@ -315,14 +311,6 @@ public class MainActivity extends Activity {
             webView.onPause();
         }
         super.onPause();
-    }
-
-    @Override
-    protected void onSaveInstanceState(Bundle outState) {
-        super.onSaveInstanceState(outState);
-        if (webView != null) {
-            webView.saveState(outState);
-        }
     }
 
     @Override

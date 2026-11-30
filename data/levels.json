@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "theme": "第一位射手",
+    "visual": "绿色嫩芽、种子或豆荚",
+    "behavior": "直线单发射击",
+    "rows": [
+      2
+    ],
+    "flags": 0,
+    "waves": 5,
+    "enemies": [
+      "normal"
+    ],
+    "mode": "normal",
+    "strength": 1.0,
+    "tutorial": "projectile"
+  },
+  {
+    "id": 2,
+    "theme": "阳光工坊",
+    "visual": "太阳、花朵或发光的造型",
+    "behavior": "生产阳光",
+    "rows": [
+      1,
+      2,
+      3
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag"
+    ],
+    "mode": "normal",
+    "strength": 1.0,
+    "tutorial": "sun"
+  },
+  {
+    "id": 3,
+    "theme": "爆裂果实",
+    "visual": "水果造型",
+    "behavior": "爆炸或范围爆发",
+    "rows": [
+      1,
+      2,
+      3
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone"
+    ],
+    "mode": "normal",
+    "strength": 1.3
+  },
+  {
+    "id": 4,
+    "theme": "坚固卫士",
+    "visual": "甲壳、盾牌或盔甲",
+    "behavior": "防御、保护或承受伤害",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone"
+    ],
+    "mode": "normal",
+    "strength": 1.6
+  },
+  {
+    "id": 5,
+    "theme": "滚球派对",
+    "visual": "圆形或球类造型",
+    "behavior": "滚动攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "bucket"
+    ],
+    "mode": "bowling",
+    "strength": 2.0
+  },
+  {
+    "id": 6,
+    "theme": "地下伏击",
+    "visual": "地下生物或埋伏的造型",
+    "behavior": "陷阱、地雷或伏击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole"
+    ],
+    "mode": "normal",
+    "strength": 1.8
+  },
+  {
+    "id": 7,
+    "theme": "冰雪守卫",
+    "visual": "冰雪造型",
+    "behavior": "减速或冻结",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole"
+    ],
+    "mode": "normal",
+    "strength": 2.0
+  },
+  {
+    "id": 8,
+    "theme": "大口吞吞",
+    "visual": "大嘴造型",
+    "behavior": "咬合或吞噬",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 10,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 2.5
+  },
+  {
+    "id": 9,
+    "theme": "连击小队",
+    "visual": "多头或成组造型",
+    "behavior": "连发、分裂或多段攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 2.7
+  },
+  {
+    "id": 10,
+    "theme": "花园合奏",
+    "visual": "花束或乐器造型",
+    "behavior": "协同或连锁攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "conveyor",
+    "strength": 3.0
+  },
+  {
+    "id": 11,
+    "theme": "迷雾沼泽",
+    "visual": "湿地水草、沼泽生物",
+    "behavior": "减速与持续伤害",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 15,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone"
+    ],
+    "mode": "normal",
+    "strength": 3.2
+  },
+  {
+    "id": 12,
+    "theme": "铁壁前线",
+    "visual": "铁甲、盾牌或钢盔造型",
+    "behavior": "高血量与承伤",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 1,
+    "waves": 15,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole"
+    ],
+    "mode": "normal",
+    "strength": 3.4
+  },
+  {
+    "id": 13,
+    "theme": "滚球狂欢",
+    "visual": "圆形或球类造型",
+    "behavior": "滚动攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole"
+    ],
+    "mode": "bowling",
+    "strength": 3.5
+  },
+  {
+    "id": 14,
+    "theme": "熔岩裂谷",
+    "visual": "熔岩与火焰造型",
+    "behavior": "范围灼烧",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 20,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 3.7
+  },
+  {
+    "id": 15,
+    "theme": "夜行节奏",
+    "visual": "夜行动物或月光造型",
+    "behavior": "潜伏与突袭",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 25,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 3.9
+  },
+  {
+    "id": 16,
+    "theme": "屋顶突击",
+    "visual": "屋顶砖瓦与投掷造型",
+    "behavior": "抛射攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 2,
+    "waves": 25,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 4.1
+  },
+  {
+    "id": 17,
+    "theme": "传送带风暴",
+    "visual": "机械与传送带造型",
+    "behavior": "快节奏连续投放",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 3,
+    "waves": 30,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "conveyor",
+    "strength": 4.3
+  },
+  {
+    "id": 18,
+    "theme": "沙漠商队",
+    "visual": "沙丘与骆驼造型",
+    "behavior": "远程与穿透",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 3,
+    "waves": 30,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 4.5
+  },
+  {
+    "id": 19,
+    "theme": "幽灵花园",
+    "visual": "半透明幽灵造型",
+    "behavior": "穿甲与无视护甲",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 3,
+    "waves": 35,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 4.7
+  },
+  {
+    "id": 20,
+    "theme": "机械工坊",
+    "visual": "齿轮与机械造型",
+    "behavior": "多段连击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 3,
+    "waves": 35,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 4.9
+  },
+  {
+    "id": 21,
+    "theme": "潮汐回廊",
+    "visual": "海浪与水花造型",
+    "behavior": "推挤与位移",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 4,
+    "waves": 40,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 5.1
+  },
+  {
+    "id": 22,
+    "theme": "双子突袭",
+    "visual": "成对或分裂造型",
+    "behavior": "双目标攻击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 4,
+    "waves": 40,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 5.3
+  },
+  {
+    "id": 23,
+    "theme": "冰雪围城",
+    "visual": "冰雪造型",
+    "behavior": "冻结与减速",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 4,
+    "waves": 45,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "bowling",
+    "strength": 5.5
+  },
+  {
+    "id": 24,
+    "theme": "钢铁洪流",
+    "visual": "重装甲造型",
+    "behavior": "高护甲与冲撞",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 4,
+    "waves": 45,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 5.7
+  },
+  {
+    "id": 25,
+    "theme": "暗夜追猎",
+    "visual": "夜视与追踪造型",
+    "behavior": "锁定与追击",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 5,
+    "waves": 50,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 5.9
+  },
+  {
+    "id": 26,
+    "theme": "蜂群来袭",
+    "visual": "群集昆虫造型",
+    "behavior": "分裂与群攻",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 5,
+    "waves": 50,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "conveyor",
+    "strength": 6.1
+  },
+  {
+    "id": 27,
+    "theme": "熔火核心",
+    "visual": "核心与爆裂造型",
+    "behavior": "大范围爆炸",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 5,
+    "waves": 55,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 6.3
+  },
+  {
+    "id": 28,
+    "theme": "时空裂缝",
+    "visual": "扭曲与裂隙造型",
+    "behavior": "时间与速度操控",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 5,
+    "waves": 55,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 6.5
+  },
+  {
+    "id": 29,
+    "theme": "终局前夜",
+    "visual": "精炼的战斗造型",
+    "behavior": "综合攻防",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 6,
+    "waves": 60,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 6.7
+  },
+  {
+    "id": 30,
+    "theme": "彩纸庆典",
+    "visual": "纸屑与彩带造型",
+    "behavior": "庆典式齐射",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 6,
+    "waves": 60,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 7.0
+  },
+  {
+    "id": 31,
+    "theme": "无尽回廊",
+    "visual": "循环往复的回廊造型",
+    "behavior": "适应任何战斗节奏",
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "flags": 20,
+    "waves": 200,
+    "enemies": [
+      "normal",
+      "flag",
+      "cone",
+      "pole",
+      "bucket"
+    ],
+    "mode": "normal",
+    "strength": 7.2
+  }
+]
