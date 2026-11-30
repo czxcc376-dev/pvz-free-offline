@@ -6,3 +6,7 @@ local.properties
 out/
 *.apk
 *.keystore
+
+# 临时文件
+r.json
+*.log
