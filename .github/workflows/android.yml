@@ -9,7 +9,59 @@ permissions:
   contents: write
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Syntax check offline scripts
+        run: |
+          node --check app/src/main/assets/toy/draw-and-grow/offline/ai-boost.js
+          node --check app/src/main/assets/toy/draw-and-grow/offline/presets.js
+
+      - name: Validate preset cards
+        run: |
+          node -e '
+          const cards = require("./app/src/main/assets/toy/draw-and-grow/offline/presets.json");
+          const mech = require("./data/mechanics.json");
+          const ids = new Set(mech.map(m => m.id));
+          const REQ = ["id","name","interpretation","attack","element","image","createdAt",
+                       "schema_version","rules_version","traits","mechanics",
+                       "skill_description","stats","animation","story"];
+          let bad = 0;
+          for (const c of cards) {
+            const miss = REQ.filter(k => !(k in c));
+            if (miss.length) { console.log("缺字段", c.id, miss); bad++; }
+            if (c.schema_version !== 1) { console.log("schema_version 错", c.id); bad++; }
+            if (c.animation.selection_pending !== false) { console.log("selection_pending 错", c.id); bad++; }
+            if (!c.story.trim()) { console.log("story 空", c.id); bad++; }
+            if (c.attack === "custom") { console.log("custom 需沙箱", c.id); bad++; }
+            const unknown = c.mechanics.filter(m => !ids.has(m));
+            if (unknown.length) { console.log("未知机制", c.id, unknown); bad++; }
+          }
+          console.log("卡片", cards.length, "问题", bad);
+          if (bad) process.exit(1);
+          '
+
+      - name: Test preset injection
+        run: node tools/test_presets.js
+
+      - name: Test AI boost layer
+        run: node tools/test_ai_boost.js
+
+      - name: Verify patch report
+        run: |
+          test -f data/patch-report.json || { echo "缺少 patch-report.json"; exit 1; }
+          cat data/patch-report.json
+
   build:
+    needs: validate
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -50,7 +102,8 @@ jobs:
           name: 离线版构建 ${{ github.run_number }}
           body: |
             自动云构建产物，可直接安装。
-            内置离线资源，无需联机即可进入游戏。
+            内置离线资源与 8 个预设角色，31 关战役 + 无尽回廊。
+            三档倍速、AI 生成增强、拖拽手感优化。
           files: out/*.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
