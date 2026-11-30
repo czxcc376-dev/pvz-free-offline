@@ -91,6 +91,41 @@ def patch_levels(report):
     }
 
 
+# 拖拽阈值：8px 偏大，手指抖动会误判为拖拽
+DRAG_PATCHES = [
+    ("Math.hypot(t.x-t.startX,t.y-t.startY)<8", "Math.hypot(t.x-t.startX,t.y-t.startY)<5", 1),
+]
+
+# 失败结算加快捷重开：在返回备战桌之前插入一个重开按钮
+RETRY_OLD = 'c(`button`,{onClick:r[5]||=e=>g(`leave`)},`返回备战桌`)'
+RETRY_NEW = ('c(`button`,{onClick:e=>{g(`retry`),g(`leave`)}},`重开一局`),'
+             'c(`button`,{onClick:r[5]||=e=>g(`leave`)},`返回备战桌`)')
+
+
+def patch_handfeel(report):
+    text = open(BATTLE, encoding="utf-8").read()
+    applied = {}
+    for old, new, expected in DRAG_PATCHES:
+        if new in text:
+            applied["drag"] = "already"
+            continue
+        found = text.count(old)
+        if found != expected:
+            raise SystemExit(f"拖拽补丁命中 {found} 处，期望 {expected}")
+        text = text.replace(old, new)
+        applied["drag"] = found
+    if "重开一局" in text:
+        applied["retry"] = "already"
+    else:
+        found = text.count(RETRY_OLD)
+        if found != 1:
+            raise SystemExit(f"重开按钮命中 {found} 处，期望 1")
+        text = text.replace(RETRY_OLD, RETRY_NEW)
+        applied["retry"] = found
+    open(BATTLE, "w", encoding="utf-8").write(text)
+    report["handfeel"] = applied
+
+
 def patch_speed(report):
     text = open(BATTLE, encoding="utf-8").read()
     applied = {}
@@ -108,21 +143,28 @@ def patch_speed(report):
 
 
 HTML = ASSETS + "../index.html"
-SCRIPT_TAG = '<script src="offline/ai-boost.js"></script>'
+SCRIPT_TAGS = [
+    '<script src="offline/ai-boost.js"></script>',
+    '<script src="offline/presets.js"></script>',
+]
 
 
 def patch_html(report):
     text = open(HTML, encoding="utf-8").read()
-    if SCRIPT_TAG in text:
-        report["ai_boost_script"] = "already"
-        return
     marker = "<title>"
     pos = text.find(marker)
     if pos < 0:
         raise SystemExit("index.html 结构变化，找不到插入点")
-    text = text[:pos] + SCRIPT_TAG + "\n" + text[pos:]
-    open(HTML, "w", encoding="utf-8").write(text)
-    report["ai_boost_script"] = "inserted"
+    added = []
+    for tag in SCRIPT_TAGS:
+        if tag in text:
+            continue
+        text = text[:pos] + tag + "\n" + text[pos:]
+        pos = text.find(marker)
+        added.append(tag)
+    if added:
+        open(HTML, "w", encoding="utf-8").write(text)
+    report["scripts"] = added or "already"
 
 
 def main():
@@ -130,6 +172,7 @@ def main():
     report = {"baseline_sha256": baseline["sha256"]}
     patch_levels(report)
     patch_speed(report)
+    patch_handfeel(report)
     patch_html(report)
     json.dump(report, open(REPORT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(json.dumps(report, ensure_ascii=False, indent=2))

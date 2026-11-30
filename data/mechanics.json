@@ -1,0 +1,482 @@
+[
+  {
+    "id": "burn",
+    "name": "灼烧",
+    "group": "状态",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后每秒造成基础伤害的18%，持续3秒，同类刷新。"
+  },
+  {
+    "id": "poison",
+    "name": "中毒",
+    "group": "状态",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后每秒造成基础伤害的12%，持续5秒，同类刷新。"
+  },
+  {
+    "id": "slow",
+    "name": "冰缓",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后移动速度降低40%，持续2秒。"
+  },
+  {
+    "id": "freeze",
+    "name": "冰冻",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "冻结目标1.2秒，停止移动与攻击；解冻后减速40%持续2秒，同一目标每5秒最多冻结一次。"
+  },
+  {
+    "id": "stun",
+    "name": "眩晕",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "命中后停止移动与攻击0.7秒，同一目标每3秒最多触发一次。"
+  },
+  {
+    "id": "root",
+    "name": "缠绕",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后禁锢移动1.5秒，目标仍可攻击。"
+  },
+  {
+    "id": "weaken",
+    "name": "虚弱",
+    "group": "状态",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后使敌人的啃咬伤害降低40%，持续4秒。"
+  },
+  {
+    "id": "brittle",
+    "name": "破防",
+    "group": "状态",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后使目标承受的直接伤害提高25%，持续4秒。"
+  },
+  {
+    "id": "knockback",
+    "name": "击退",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "将命中目标向右推0.45格，同一目标每2秒最多触发一次。"
+  },
+  {
+    "id": "pull",
+    "name": "牵引",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 25,
+    "description": "将命中目标向植物拉近0.35格，不越过植物。"
+  },
+  {
+    "id": "lifesteal",
+    "name": "吸血",
+    "group": "伤害",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中后按实际伤害的20%恢复自身生命，不溢出。"
+  },
+  {
+    "id": "execute",
+    "name": "斩杀",
+    "group": "伤害",
+    "scope": "attack",
+    "cost": 25,
+    "description": "对生命低于25%的敌人造成额外60%直接伤害。"
+  },
+  {
+    "id": "splash",
+    "name": "溅射",
+    "group": "弹道",
+    "scope": "attack",
+    "cost": 50,
+    "description": "命中后对0.8格内最多3名其他敌人造成35%伤害，不连锁触发。"
+  },
+  {
+    "id": "chain_hit",
+    "name": "连锁电击",
+    "group": "弹道",
+    "scope": "attack",
+    "cost": 50,
+    "description": "命中后向1.6格内最多2名其他敌人传导40%伤害，不递归触发。"
+  },
+  {
+    "id": "pierce",
+    "name": "贯穿",
+    "group": "弹道",
+    "scope": "straight",
+    "cost": 50,
+    "description": "直线弹道可穿过最多3个敌人，每个敌人每段弹道只受击一次。"
+  },
+  {
+    "id": "split",
+    "name": "分裂弹",
+    "group": "弹道",
+    "scope": "projectile",
+    "cost": 50,
+    "description": "发射时向相邻两行各追加一枚35%伤害的子弹。"
+  },
+  {
+    "id": "ricochet",
+    "name": "反弹追击",
+    "group": "弹道",
+    "scope": "missile",
+    "cost": 50,
+    "description": "弹体命中后寻找附近新目标，最多弹跳2次，每跳伤害减半。"
+  },
+  {
+    "id": "heal",
+    "name": "邻株治疗",
+    "group": "支援",
+    "scope": "persistent",
+    "cost": 25,
+    "description": "每4秒为1.6格内最多3株受伤植物恢复12点生命。"
+  },
+  {
+    "id": "shield",
+    "name": "护盾",
+    "group": "支援",
+    "scope": "persistent",
+    "cost": 50,
+    "description": "每4秒为附近最多3株植物补充25护盾，上限50，持续8秒。"
+  },
+  {
+    "id": "haste",
+    "name": "加速光环",
+    "group": "支援",
+    "scope": "persistent",
+    "cost": 50,
+    "description": "每4秒使附近最多3株植物的攻击间隔缩短20%，持续6秒，不加速阳光生产。"
+  },
+  {
+    "id": "fortify",
+    "name": "坚固光环",
+    "group": "支援",
+    "scope": "persistent",
+    "cost": 25,
+    "description": "每4秒使附近最多3株植物受到的啃咬伤害降低30%，持续6秒。"
+  },
+  {
+    "id": "thorns",
+    "name": "荆棘反伤",
+    "group": "防御",
+    "scope": "blocking",
+    "cost": 25,
+    "description": "被啃咬时返还实际承受伤害的30%，不会触发其他命中机制。"
+  },
+  {
+    "id": "regen",
+    "name": "自我修复",
+    "group": "防御",
+    "scope": "persistent",
+    "cost": 25,
+    "description": "每2秒恢复自身4点生命，不超过生命上限。"
+  },
+  {
+    "id": "death_burst",
+    "name": "凋零爆发",
+    "group": "防御",
+    "scope": "all",
+    "cost": 50,
+    "description": "死亡时对1.5格内最多3个敌人造成40伤害，不触发其他命中机制。"
+  },
+  {
+    "id": "rebirth",
+    "name": "一次重生",
+    "group": "防御",
+    "scope": "persistent",
+    "cost": 75,
+    "description": "首次生命耗尽时以35%生命复活，每株仅触发一次。"
+  },
+  {
+    "id": "sun_on_hit",
+    "name": "命中采光",
+    "group": "经济",
+    "scope": "attack",
+    "cost": 50,
+    "description": "有效命中后获得5阳光，每株每3秒最多触发一次。"
+  },
+  {
+    "id": "sun_on_kill",
+    "name": "击杀采光",
+    "group": "经济",
+    "scope": "attack",
+    "cost": 50,
+    "description": "自己造成的直接或持续伤害击杀敌人时获得15阳光。"
+  },
+  {
+    "id": "summon",
+    "name": "萌芽召唤",
+    "group": "召唤",
+    "scope": "persistent",
+    "cost": 75,
+    "description": "每12秒在相邻空格召唤一株小芽，每个母株最多同时拥有2株；小芽不继承召唤和附加机制。"
+  },
+  {
+    "id": "grow",
+    "name": "战场生长",
+    "group": "成长",
+    "scope": "persistent",
+    "cost": 50,
+    "description": "存活20秒后生命上限增加40、攻击伤害增加25%，每株仅成长一次，不提高阳光收益。"
+  },
+  {
+    "id": "magnet",
+    "name": "磁力卸甲",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "命中重甲敌人时移除重甲，将其生命上限降至180并恢复普通移动速度。"
+  },
+  {
+    "id": "fear",
+    "name": "恐惧驱散",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "使敌人向右逃跑1.5秒，期间无法攻击，同一目标每5秒最多触发一次。"
+  },
+  {
+    "id": "mark",
+    "name": "集火标记",
+    "group": "伤害",
+    "scope": "attack",
+    "cost": 25,
+    "description": "标记敌人5秒，射程内的植物优先攻击被标记的目标。"
+  },
+  {
+    "id": "longshot",
+    "name": "远距狙击",
+    "group": "伤害",
+    "scope": "ranged",
+    "cost": 25,
+    "description": "距离越远伤害越高，距离达到6格时提高30%。"
+  },
+  {
+    "id": "heavy_hit",
+    "name": "三击重锤",
+    "group": "伤害",
+    "scope": "repeat_attack",
+    "cost": 25,
+    "description": "每3次有效直接命中，第3次伤害提高80%，不计持续和衍生伤害。"
+  },
+  {
+    "id": "first_strike",
+    "name": "初见强袭",
+    "group": "伤害",
+    "scope": "attack",
+    "cost": 25,
+    "description": "每株首次有效直接命中的伤害提高75%，之后不重复触发。"
+  },
+  {
+    "id": "overkill",
+    "name": "溢伤传导",
+    "group": "伤害",
+    "scope": "attack",
+    "cost": 25,
+    "description": "直接击杀后，将溢出伤害的50%传给1.2格内另一名敌人，不连锁触发。"
+  },
+  {
+    "id": "rampage",
+    "name": "击杀狂热",
+    "group": "成长",
+    "scope": "repeat_attack",
+    "cost": 50,
+    "description": "自己击杀敌人后攻速提高5%，最多4层，持续6秒；到期清空。"
+  },
+  {
+    "id": "contagion",
+    "name": "疫毒传播",
+    "group": "反应",
+    "scope": "attack",
+    "cost": 50,
+    "description": "命中附加每秒基础伤害10%的疫毒，持续4秒；该目标死亡后传播给1.3格内最多2名敌人，传播本身不继续扩散。"
+  },
+  {
+    "id": "bleed",
+    "name": "移动裂伤",
+    "group": "状态",
+    "scope": "attack",
+    "cost": 25,
+    "description": "标记目标6秒，其每移动1格承受基础伤害50%的裂伤；击退和牵引也计入，停住时不受该伤害。"
+  },
+  {
+    "id": "detonate",
+    "name": "定时引爆",
+    "group": "反应",
+    "scope": "attack",
+    "cost": 50,
+    "description": "给目标安放1.5秒引信，随后对0.8格内最多3个目标造成基础伤害50%的爆炸；目标提前死亡也会引爆，每个目标4秒内只安放一次，不连锁触发。"
+  },
+  {
+    "id": "disarm",
+    "name": "封口缴械",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 25,
+    "description": "使目标3秒无法啃咬但仍可移动，同一目标每5秒最多触发一次。"
+  },
+  {
+    "id": "charm",
+    "name": "短暂魅惑",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 75,
+    "description": "使目标4秒转向攻击其他敌人，每0.8秒造成12伤害；植物不主动攻击它，已有持续伤害仍结算，同一目标8秒内只触发一次。"
+  },
+  {
+    "id": "banish",
+    "name": "短暂放逐",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "使目标暂离战场1.5秒，期间不能行动、无法被选中也不受伤；同一目标8秒内只触发一次。"
+  },
+  {
+    "id": "knockup",
+    "name": "击飞落震",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "击飞目标0.8秒，期间停止行动且避开地面伤害；落地时对0.7格内最多2名其他敌人造成基础伤害30%的震荡，同一目标5秒内只触发一次。"
+  },
+  {
+    "id": "volatile",
+    "name": "爆裂遗骸",
+    "group": "反应",
+    "scope": "attack",
+    "cost": 50,
+    "description": "给命中目标留下爆裂印记，死亡时对1.1格内最多3名敌人造成基础伤害35%的爆炸，不连锁触发。"
+  },
+  {
+    "id": "taunt",
+    "name": "跨行嘲讽",
+    "group": "防御",
+    "scope": "blocking",
+    "cost": 25,
+    "description": "每4秒将1.2格内的一名相邻行敌人吸引到自己这行，同一敌人6秒内不再换道。"
+  },
+  {
+    "id": "lane_shift",
+    "name": "旋风换道",
+    "group": "控制",
+    "scope": "attack",
+    "cost": 50,
+    "description": "将命中敌人移到相邻一行，同一目标6秒内只换道一次，不越出草坪。"
+  },
+  {
+    "id": "guardian",
+    "name": "邻株代伤",
+    "group": "防御",
+    "scope": "blocking",
+    "cost": 25,
+    "description": "1.6格内友军被啃咬时，用自身生命承担30%伤害；每次只由一株守护者承担，不循环转移。"
+  },
+  {
+    "id": "decoy",
+    "name": "诱饵幼苗",
+    "group": "召唤",
+    "scope": "persistent",
+    "cost": 50,
+    "description": "每10秒在相邻空格生成一株55生命的阻挡幼苗，存活20秒且不攻击、不继承机制；与其他幼苗共用每母株最多2株的上限。"
+  },
+  {
+    "id": "mend_on_hit",
+    "name": "命中援护",
+    "group": "支援",
+    "scope": "attack",
+    "cost": 25,
+    "description": "有效直接命中后，为1.6格内生命比例最低的友方恢复4生命，每株每秒最多触发一次。"
+  },
+  {
+    "id": "parry",
+    "name": "招架反震",
+    "group": "防御",
+    "scope": "blocking",
+    "cost": 50,
+    "description": "每5秒可完全挡住一次啃咬，并向攻击者反震12伤害，不触发其他命中机制。"
+  },
+  {
+    "id": "countershot",
+    "name": "受击反击弹",
+    "group": "防御",
+    "scope": "blocking_attack",
+    "cost": 25,
+    "description": "被有效啃咬后，向攻击者发射一枚35%基础伤害的反击弹，每株3秒内只反击一次。"
+  },
+  {
+    "id": "sacrifice",
+    "name": "凋零庇护",
+    "group": "支援",
+    "scope": "all",
+    "cost": 50,
+    "description": "真正死亡时为1.6格内最多3株友方恢复20生命并增加25护盾，上限50、持续6秒；重生前不触发。"
+  },
+  {
+    "id": "feast",
+    "name": "猎食成长",
+    "group": "成长",
+    "scope": "repeat_attack",
+    "cost": 50,
+    "description": "自己每次击杀永久提高4%直接伤害，最多5层；幼苗不继承层数。"
+  },
+  {
+    "id": "spend_sun",
+    "name": "阳光增幅",
+    "group": "经济",
+    "scope": "attack",
+    "cost": 25,
+    "description": "每次有效直接命中自动消耗5阳光，使本次伤害提高45%；阳光不足时正常攻击，不会扣成负数。"
+  },
+  {
+    "id": "battery",
+    "name": "静候蓄能",
+    "group": "成长",
+    "scope": "repeat_attack",
+    "cost": 25,
+    "description": "射程内没有可攻击敌人时每3秒积蓄一层能量，最多3层；下次有效直接命中每层增伤20%并清空。"
+  },
+  {
+    "id": "shatter",
+    "name": "破冰碎裂",
+    "group": "反应",
+    "scope": "attack",
+    "cost": 25,
+    "description": "命中已冰冻的敌人时本次伤害提高35%，并对周围最多2名敌人造成30%基础伤害；解除冰冻但保留减速，不连锁触发。"
+  },
+  {
+    "id": "combustion",
+    "name": "燃毒爆鸣",
+    "group": "反应",
+    "scope": "attack",
+    "cost": 50,
+    "description": "命中已经中毒的敌人时消耗毒素，对1格内最多3名敌人追加50%基础伤害爆鸣；同一目标3秒内只触发一次，不连锁触发。"
+  },
+  {
+    "id": "tempo",
+    "name": "节拍推进",
+    "group": "支援",
+    "scope": "persistent",
+    "cost": 50,
+    "description": "每8秒让1.6格内最多3株友方攻击植物的下一次攻击提前0.6秒；不推进阳光、一次性爆炸或正在执行的动作。"
+  },
+  {
+    "id": "rebate",
+    "name": "凋零回收",
+    "group": "经济",
+    "scope": "all",
+    "cost": 25,
+    "description": "真正死亡时返还种植费用的25%，向下取整且最多50阳光；幼苗不产生返还，重生前不触发。"
+  }
+]

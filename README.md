@@ -18,6 +18,29 @@
 | 难度曲线 | 新增关卡按 waves / flags / strength 递增，敌人池逐步放开 |
 | 三档倍速 | 原版 1×/2×，扩展为 1× → 2× → 3× 循环 |
 | 关卡数据可编辑 | 全部关卡集中在 `data/levels.json`，改完跑脚本即可 |
+| 拖拽手感 | 拖动判定阈值 8px → 5px，手指抖动不再误判为拖拽 |
+| 失败快捷重开 | 结算页新增「重开一局」，不用退回备战桌再进 |
+
+## 技能与预设角色
+
+游戏里植物的本领是「机制组合」，共 60 项机制（状态、控制、伤害、弹道、支援、防御、经济、召唤、成长、反应十类），不是任意代码。内置 8 个预设角色，全部使用真实机制 id：
+
+| 角色 | 类型 | 机制 |
+| --- | --- | --- |
+| 青芽射手 | 射击 | 贯穿、初见强袭 |
+| 火核焰心 | 射击 | 灼烧、溅射、燃毒爆鸣 |
+| 霜晶守卫 | 射击 | 冰缓、冰冻、破冰碎裂 |
+| 铁壳壁垒 | 阻挡 | 荆棘反伤、自我修复、邻株代伤 |
+| 日光工坊 | 产阳光 | 命中采光、加速光环 |
+| 毒藤猎手 | 射击 | 中毒、疫毒传播、斩杀 |
+| 节拍乐手 | 支援 | 节拍推进、命中援护、护盾 |
+| 伏地陷阱 | 陷阱 | 定时引爆、爆裂遗骸、凋零爆发 |
+
+预设卡片由 `tools/build_presets.py` 按游戏真实卡片结构生成（字段取自打包产物里的默认卡片骨架），造型是内联 SVG，不引入二进制素材。`offline/presets.js` 会在游戏建好 IndexedDB 后把缺失的预设写入 `cards` 存储，只补不覆盖，不动你自己的卡。
+
+想重置预设：控制台执行 `OfflinePresets.clear()`。想手动重新注入：`OfflinePresets.inject()`。
+
+**关于自定义技能**：`attack: custom` 这类需要 `ability.version === 2` 加沙箱 spec，由 AI 生成、经 quickjs 沙箱校验后才可用。预设刻意只用不需要沙箱的类型（`projectile / sun / melee / wall / support / trap / channel`），这样不配 API Key 也能直接开打。
 
 关卡表通过 `tools/build_levels.py` 生成，`tools/apply_patch.py` 写回产物。原 10 关的源码文本原样保留，只追加新关，避免无谓改动。
 
@@ -66,11 +89,14 @@
 ## 本地构建
 
 ```bash
-python3 tools/extract_levels.py
-python3 tools/build_levels.py
-python3 tools/apply_patch.py
+python3 tools/extract_levels.py      # 抽取原始关卡与敌人数值
+python3 tools/build_levels.py        # 生成 31 关关卡表
+python3 tools/build_presets.py       # 生成 8 张预设卡片
+python3 tools/apply_patch.py         # 写回产物（幂等）
 gradle :app:assembleDebug
 ```
+
+`apply_patch.py` 每次执行都会输出 `data/patch-report.json`，记录每处补丁的命中数。命中数与预期不符会直接报错退出，不会产出坏包。
 
 ## 声明
 

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "preset-sprout",
+    "name": "青芽射手",
+    "interpretation": "花园里最先醒来的小芽，总爱把第一缕阳光当作发令枪。",
+    "attack": "projectile",
+    "element": "leaf",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Ccircle%20cx=%2258%22%20cy=%2270%22%20r=%2226%22%20fill=%22%237CB342%22/%3E%3Cpath%20d=%22M58%2044c-8-12-4-22%204-26%202%2010%208%2014%2014%2016z%22%20fill=%22%2366BB6A%22/%3E%3Ccircle%20cx=%2250%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3Ccircle%20cx=%2268%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000000,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "直线射击",
+      "穿透三连"
+    ],
+    "mechanics": [
+      "pierce",
+      "first_strike"
+    ],
+    "skill_description": "直线射击；穿透三连。",
+    "stats": {
+      "hp": 300,
+      "damage": 20,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 7.5,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "花园里最先醒来的小芽，总爱把第一缕阳光当作发令枪。"
+  },
+  {
+    "id": "preset-ember",
+    "name": "火核焰心",
+    "interpretation": "被雷火点过一次之后，它再也没凉下来。",
+    "attack": "projectile",
+    "element": "fire",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Ccircle%20cx=%2258%22%20cy=%2270%22%20r=%2226%22%20fill=%22%23FF7043%22/%3E%3Cpath%20d=%22M58%2044c-8-12-4-22%204-26%202%2010%208%2014%2014%2016z%22%20fill=%22%2366BB6A%22/%3E%3Ccircle%20cx=%2250%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3Ccircle%20cx=%2268%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000001,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "灼烧溅射",
+      "燃毒爆鸣"
+    ],
+    "mechanics": [
+      "burn",
+      "splash",
+      "combustion"
+    ],
+    "skill_description": "灼烧溅射；燃毒爆鸣。",
+    "stats": {
+      "hp": 300,
+      "damage": 20,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 7.5,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "被雷火点过一次之后，它再也没凉下来。"
+  },
+  {
+    "id": "preset-frost",
+    "name": "霜晶守卫",
+    "interpretation": "它打喷嚏的时候，整条草坪都会结一层薄霜。",
+    "attack": "projectile",
+    "element": "ice",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Ccircle%20cx=%2258%22%20cy=%2270%22%20r=%2226%22%20fill=%22%234FC3F7%22/%3E%3Cpath%20d=%22M58%2044c-8-12-4-22%204-26%202%2010%208%2014%2014%2016z%22%20fill=%22%2366BB6A%22/%3E%3Ccircle%20cx=%2250%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3Ccircle%20cx=%2268%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000002,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "冰缓冻结",
+      "破冰碎裂"
+    ],
+    "mechanics": [
+      "slow",
+      "freeze",
+      "shatter"
+    ],
+    "skill_description": "冰缓冻结；破冰碎裂。",
+    "stats": {
+      "hp": 300,
+      "damage": 20,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 7.5,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "它打喷嚏的时候，整条草坪都会结一层薄霜。"
+  },
+  {
+    "id": "preset-bulwark",
+    "name": "铁壳壁垒",
+    "interpretation": "外壳硬得能当板凳坐，脾气却软得很。",
+    "attack": "wall",
+    "element": "leaf",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Crect%20x=%2226%22%20y=%2234%22%20width=%2276%22%20height=%2260%22%20rx=%2210%22%20fill=%22%237CB342%22/%3E%3Crect%20x=%2238%22%20y=%2246%22%20width=%2252%22%20height=%2216%22%20rx=%226%22%20fill=%22%23FFFFFF%22%20fill-opacity=%220.35%22/%3E%3Ccircle%20cx=%2250%22%20cy=%2276%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3Ccircle%20cx=%2278%22%20cy=%2276%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000003,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "高生命",
+      "反伤与代伤"
+    ],
+    "mechanics": [
+      "thorns",
+      "regen",
+      "guardian"
+    ],
+    "skill_description": "高生命；反伤与代伤。",
+    "stats": {
+      "hp": 4000,
+      "damage": 0,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 30,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "外壳硬得能当板凳坐，脾气却软得很。"
+  },
+  {
+    "id": "preset-sunwell",
+    "name": "日光工坊",
+    "interpretation": "把每一次日出都攒成一小罐阳光，分给路过的同伴。",
+    "attack": "sun",
+    "element": "leaf",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Ccircle%20cx=%2264%22%20cy=%2264%22%20r=%2230%22%20fill=%22%237CB342%22/%3E%3Ccircle%20cx=%2264%22%20cy=%2264%22%20r=%2218%22%20fill=%22%23FFF59D%22/%3E%3Cg%20stroke=%22%237CB342%22%20stroke-width=%225%22%20stroke-linecap=%22round%22%3E%3Cpath%20d=%22M64%2018v14M64%2096v14M18%2064h14M96%2064h14%22/%3E%3Cpath%20d=%22M32%2032l10%2010M86%2086l10%2010M96%2032l-10%2010M42%2086l-10%2010%22/%3E%3C/g%3E%3C/svg%3E",
+    "createdAt": 1700000000004,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "稳定产阳光",
+      "加速光环"
+    ],
+    "mechanics": [
+      "sun_on_hit",
+      "haste"
+    ],
+    "skill_description": "稳定产阳光；加速光环。",
+    "stats": {
+      "hp": 300,
+      "damage": 0,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 50,
+      "plant_cooldown": 7.5,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false,
+      "sun_amount": 25,
+      "sun_interval": 24
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "把每一次日出都攒成一小罐阳光，分给路过的同伴。"
+  },
+  {
+    "id": "preset-viper",
+    "name": "毒藤猎手",
+    "interpretation": "藤蔓里藏着不肯说明来源的汁液，敌人闻着就腿软。",
+    "attack": "projectile",
+    "element": "poison",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Ccircle%20cx=%2258%22%20cy=%2270%22%20r=%2226%22%20fill=%22%239C6BC8%22/%3E%3Cpath%20d=%22M58%2044c-8-12-4-22%204-26%202%2010%208%2014%2014%2016z%22%20fill=%22%2366BB6A%22/%3E%3Ccircle%20cx=%2250%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3Ccircle%20cx=%2268%22%20cy=%2264%22%20r=%225%22%20fill=%22%232E3B22%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000005,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "中毒传播",
+      "斩杀"
+    ],
+    "mechanics": [
+      "poison",
+      "contagion",
+      "execute"
+    ],
+    "skill_description": "中毒传播；斩杀。",
+    "stats": {
+      "hp": 300,
+      "damage": 20,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 7.5,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "藤蔓里藏着不肯说明来源的汁液，敌人闻着就腿软。"
+  },
+  {
+    "id": "preset-tempo",
+    "name": "节拍乐手",
+    "interpretation": "它一敲叶子，旁边的植物就忍不住想加快半拍。",
+    "attack": "support",
+    "element": "leaf",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Cpath%20d=%22M64%2024c14%2018%2026%2026%2026%2040a26%2026%200%200%201-52%200c0-14%2012-22%2026-40z%22%20fill=%22%237CB342%22/%3E%3Ccircle%20cx=%2264%22%20cy=%2266%22%20r=%2212%22%20fill=%22%23FFFFFF%22%20fill-opacity=%220.75%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000006,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "推进节奏",
+      "援护护盾"
+    ],
+    "mechanics": [
+      "tempo",
+      "mend_on_hit",
+      "shield"
+    ],
+    "skill_description": "推进节奏；援护护盾。",
+    "stats": {
+      "hp": 320,
+      "damage": 0,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 20,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": false,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "它一敲叶子，旁边的植物就忍不住想加快半拍。"
+  },
+  {
+    "id": "preset-trapper",
+    "name": "伏地陷阱",
+    "interpretation": "埋在土里的时候最安静，冒头的时候最热闹。",
+    "attack": "trap",
+    "element": "poison",
+    "image": "data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%22128%22%20height=%22128%22%20viewBox=%220%200%20128%20128%22%3E%3Cellipse%20cx=%2264%22%20cy=%2284%22%20rx=%2240%22%20ry=%2216%22%20fill=%22%239C6BC8%22%20fill-opacity=%220.55%22/%3E%3Cpath%20d=%22M34%2084l14-24%2012%2018%2012-26%2014%2032z%22%20fill=%22%235D4037%22/%3E%3C/svg%3E",
+    "createdAt": 1700000000007,
+    "schema_version": 1,
+    "rules_version": "preset-1",
+    "traits": [
+      "定时引爆",
+      "遗骸爆炸"
+    ],
+    "mechanics": [
+      "detonate",
+      "volatile",
+      "death_burst"
+    ],
+    "skill_description": "定时引爆；遗骸爆炸。",
+    "stats": {
+      "hp": 260,
+      "damage": 30,
+      "targets": 1,
+      "burst": 1,
+      "range": 9,
+      "attack_interval": 1.4,
+      "sun_cost": 100,
+      "plant_cooldown": 50,
+      "dot_dps": 0,
+      "dot_duration": 0,
+      "slow_factor": 1,
+      "slow_duration": 0,
+      "evade_cooldown": 0,
+      "single_use": true,
+      "global_attack": false
+    },
+    "animation": {
+      "floating": false,
+      "tint": "#ffffff",
+      "selection_pending": false
+    },
+    "story": "埋在土里的时候最安静，冒头的时候最热闹。"
+  }
+]

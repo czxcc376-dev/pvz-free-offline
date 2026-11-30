@@ -10,5 +10,9 @@
     "`切换到 ${k.value===1?2:k.v": "already",
     "\"aria-pressed\":k.value!=": "already"
   },
-  "ai_boost_script": "already"
+  "handfeel": {
+    "drag": "already",
+    "retry": "already"
+  },
+  "scripts": "already"
 }
