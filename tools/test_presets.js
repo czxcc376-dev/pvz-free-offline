@@ -2,7 +2,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const ASSETS = '/workspace/repo/app/src/main/assets/toy/draw-and-grow';
+const ROOT = path.resolve(__dirname, '..');
+const ASSETS = path.join(ROOT, 'app/src/main/assets/toy/draw-and-grow');
 const presets = JSON.parse(fs.readFileSync(path.join(ASSETS, 'offline/presets.json'), 'utf8'));
 
 function makeStore(keyPath) {

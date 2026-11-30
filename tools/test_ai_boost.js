@@ -1,9 +1,11 @@
 // 验证 ai-boost.js 的提示词改写、重试与缓存
 const fs = require('fs');
 
-const SRC = '/workspace/repo/app/src/main/assets/toy/draw-and-grow/offline/ai-boost.js';
+const path = require('path');
+const ROOT = path.resolve(__dirname, '..');
+const SRC = path.join(ROOT, 'app/src/main/assets/toy/draw-and-grow/offline/ai-boost.js');
 const CONFIG = JSON.parse(
-  fs.readFileSync('/workspace/repo/app/src/main/assets/toy/draw-and-grow/offline/ai-presets.json', 'utf8')
+  fs.readFileSync(path.join(ROOT, 'app/src/main/assets/toy/draw-and-grow/offline/ai-presets.json'), 'utf8')
 );
 
 const calls = [];
